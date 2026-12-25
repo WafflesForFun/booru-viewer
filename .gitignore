@@ -1,0 +1,25 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+.claude/
+captures/
+*.log
+*.hprof
+
+# Signing keys and secrets
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+.env
+.env.*
+
+# Built apps, screenshots and test artifacts
+*.apk
+*.aab
+/*.png
+/*.jpg
+/*.xml
